@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102e2a">
+  <meta name="description" content="Prepare for China's driving theory exam with DriveChina. Practice Subject 1 in your language, take timed mock exams and explore licensing guides.">
+  <title>DriveChina — Prepare for China's Driving Theory Test</title>
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="translations.js"></script>
+  <script defer src="site.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-copy="skip">Skip to content</a>
+  <div class="top">
+    <header class="wrap header">
+      <a class="brand" href="index.html"><img src="assets/icon.png" width="36" height="36" alt=""><span>DriveChina</span></a>
+      <nav class="nav" aria-label="Main navigation" data-label="nav">
+        <a href="#practice" data-copy="navPractice">Practice</a>
+        <a href="#guide" data-copy="navGuide">Licence guide</a>
+        <a href="#faq" data-copy="navFaq">FAQ</a>
+      </nav>
+      <div class="language">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>
+        <select id="language" aria-label="Website language" data-label="language">
+          <option value="en-US" lang="en">English</option>
+          <option value="zh-Hans" lang="zh-Hans">简体中文</option>
+          <option value="zh-Hant" lang="zh-Hant">繁體中文</option>
+          <option value="ja" lang="ja">日本語</option>
+          <option value="ko" lang="ko">한국어</option>
+        </select>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span><span data-copy="eyebrow">CHINA DRIVING THEORY · IPHONE</span></p>
+          <h1 id="hero-title"><span data-copy="hero1">Driving in China?</span><em data-copy="hero2">Start here.</em></h1>
+          <p class="lead" data-copy="intro">Find your licensing route and prepare for Subject 1 with illustrated questions, regional practice and timed mock exams.</p>
+          <div class="actions"><a class="button primary" href="#practice" data-copy="heroCta">Explore the app</a><a class="button outline" href="#guide" data-copy="guideCta">Find your licence route</a></div>
+          <p class="languages">English <span>·</span> 简体中文 <span>·</span> 繁體中文 <span>·</span> 日本語 <span>·</span> 한국어</p>
+        </div>
+        <div class="hero-visual">
+          <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+          <div class="phone phone-back"><img id="hero-mock" src="assets/en-US-mock.webp" width="640" height="1392" alt="Timed mock exam in DriveChina" data-alt="mockAlt"></div>
+          <div class="phone phone-front"><img id="hero-guide" src="assets/en-US-guide.webp" width="640" height="1392" fetchpriority="high" alt="DriveChina licence guide home screen" data-alt="guideAlt"></div>
+        </div>
+      </section>
+      <section id="practice" class="practice section">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="kicker" data-copy="practiceKicker">SUBJECT 1 PREP</span>
+            <h2 data-copy="practiceTitle">A study plan for test day.</h2>
+            <p data-copy="practiceCopy">Learn the rules, practise for your region and see how you do under time pressure.</p>
+          </div>
+          <div class="walkthrough">
+            <div class="walk-left">
+              <div class="choices" aria-label="App walkthrough" data-label="walk">
+                <button type="button" class="choice active" data-mode="practice" aria-pressed="true" aria-controls="walk-content" data-copy="tabPractice">Practice questions</button>
+                <button type="button" class="choice" data-mode="mock" aria-pressed="false" aria-controls="walk-content" data-copy="tabMock">Mock exam</button>
+                <button type="button" class="choice" data-mode="guide" aria-pressed="false" aria-controls="walk-content" data-copy="tabGuide">Licence guide</button>
+              </div>
+              <div id="walk-content" aria-live="polite">
+                <h3 id="walk-title">Understand the rule behind each answer.</h3>
+                <p id="walk-description">Study illustrated questions with explanations, work through chapters and review the questions you got wrong.</p>
+                <ul class="checklist" id="walk-list"><li>National and regional practice questions</li><li>Answer explanations and traffic rules</li><li>Mistake review by chapter</li></ul>
+              </div>
+            </div>
+            <div class="walk-visual"><div class="phone walk-phone"><img id="walk-image" src="assets/en-US-practice.webp" width="640" height="1392" loading="lazy" alt="Illustrated practice questions in DriveChina"></div></div>
+          </div>
+        </div>
+      </section>
+      <section id="guide" class="guide section">
+        <div class="wrap">
+          <div class="section-head">
+            <span class="kicker" data-copy="guideKicker">LICENCE GUIDE</span>
+            <h2 data-copy="guideTitle">Find the route that fits your situation.</h2>
+            <p data-copy="guideCopy">Start with the guide for your situation, then check the current requirements with your local licensing authority.</p>
+          </div>
+          <div class="routes">
+            <article><span class="route-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 16h18v-4l-2-1-2-5H7l-2 5-2 1v4Zm2 0v3m14-3v3M6 11h12M6.5 13.5h2m7 0h2"/></svg></span><h3 data-copy="route1">Visiting and renting a car</h3><p data-copy="route1Desc">Check the temporary driving permit process before you rent.</p><a href="https://en.nia.gov.cn/n147428/n147498/n147770/n147875/c158921/content.html" data-copy="official">Official guide (English)</a></article>
+            <article><span class="route-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.65"/><path d="M5.8 15c.4-1.4 1.3-2 2.7-2s2.3.6 2.7 2m2.8-5h4m-4 4h4"/></svg></span><h3 data-copy="route2">Exchanging an overseas licence</h3><p data-copy="route2Desc">See how to apply for a Chinese licence using your overseas licence.</p><a href="https://en.nia.gov.cn/n147428/n147498/n147770/n147875/c158857/content.html" data-copy="official">Official guide (English)</a></article>
+            <article><span class="route-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M7 3h7l4 4v14H6V3h1Zm7 0v5h4M9 13h6m-6 4h6"/></svg></span><h3 data-copy="route3">Getting your first licence</h3><p data-copy="route3Desc">Find the starting point for a first-time application in China.</p><a href="https://en.nia.gov.cn/n147428/n147498/n147770/n147875/c158865/content.html" data-copy="official">Official guide (English)</a></article>
+          </div>
+        </div>
+      </section>
+      <section id="faq" class="faq section">
+        <div class="wrap faq-grid">
+          <div class="section-head"><span class="kicker" data-copy="faqKicker">HELP</span><h2 data-copy="faqTitle">Common questions.</h2><a href="mailto:duanwei@nonoor.com" data-copy="contact">Contact the developer</a></div>
+          <div class="questions">
+            <details><summary data-copy="q1">Can I try the app for free?</summary><p data-copy="a1">You can try 50 practice questions and one mock exam. A one-time purchase unlocks the complete question bank, regional questions, explanations with rule references and unlimited mock exams.</p></details>
+            <details><summary data-copy="q2">Which languages does DriveChina support?</summary><p data-copy="a2">The app supports English, Simplified Chinese, Traditional Chinese, Japanese and Korean. The languages offered at an official testing centre depend on your location.</p></details>
+            <details><summary data-copy="q3">Is this a government app?</summary><p data-copy="a3">DriveChina is an independent study app. Check with your local licensing authority for current procedures, documents and exam arrangements.</p></details>
+            <details><summary data-copy="q4">How do I restore a purchase?</summary><p data-copy="a4">On a device signed in with the Apple Account used to buy the app’s upgrade, open Settings in DriveChina and choose Restore Purchases.</p></details>
+          </div>
+        </div>
+      </section>
+      <section id="availability" class="availability">
+        <div class="wrap availability-inner">
+          <img src="assets/icon.png" width="66" height="66" alt="" loading="lazy">
+          <div><h2 data-copy="downloadTitle">DriveChina for iPhone</h2><p data-copy="downloadCopy">The App Store link will appear here once the listing is available.</p></div>
+          <a class="button outline" href="mailto:duanwei@nonoor.com?subject=DriveChina%20availability" data-copy="downloadCta">Ask about availability</a>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap footer">
+      <a class="brand" href="index.html"><img src="assets/icon.png" width="28" height="28" alt=""><span>DriveChina</span></a>
+      <nav aria-label="Support and legal" data-label="footer"><a href="privacy/index.html" data-copy="privacy">Privacy</a><a href="terms/index.html" data-copy="terms">Terms</a><a href="purchase-terms/index.html" data-copy="purchase">Purchase terms</a><a href="mailto:duanwei@nonoor.com" data-copy="support">Support</a></nav>
+      <small>© 2026 nonoor</small>
+    </footer>
+  </div>
+</body>
+</html>
